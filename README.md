@@ -11,12 +11,6 @@
   <a href="https://www.linkedin.com/in/mmryd">
     <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/mmryd_/">
-    <img src="https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=000000" alt="Instagram" />
-  </a>
-  <a href="https://www.youtube.com/@mm_ryd">
-    <img src="https://img.shields.io/badge/YouTube-FFFFFF?style=for-the-badge&logo=youtube&logoColor=000000" alt="YouTube" />
-  </a>
 </p>
 
 ---
