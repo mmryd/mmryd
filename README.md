@@ -4,15 +4,6 @@
   Fresh Graduate · Full-Stack Developer · Aspiring AI/ML Engineer · Cybersecurity Enthusiast
 </p>
 
-<p align="center">
-  <a href="mailto:imaammriyadi@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/mmryd">
-    <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn" />
-  </a>
-</p>
-
 ---
 
 ## About Me
